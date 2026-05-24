@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DressKerala | Founder by THASHREEF</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f8f9fa;
+    color:#333;
+}
+
+header{
+    background:#000;
+    color:white;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:32px;
+    font-weight:700;
+    color:#fff;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+}
+
+.hero{
+    height:90vh;
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1600&q=80');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+}
+
+.hero h1{
+    font-size:65px;
+    margin-bottom:10px;
+}
+
+.hero h2{
+    color:#f4c430;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:18px;
+    max-width:650px;
+    margin:auto;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:14px 30px;
+    background:#f4c430;
+    color:black;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:600;
+}
+
+.section{
+    padding:80px 10%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+    font-size:40px;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.card img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card-content h3{
+    margin-bottom:10px;
+}
+
+.about{
+    max-width:800px;
+    margin:auto;
+    text-align:center;
+    line-height:1.8;
+}
+
+.founder-box{
+    margin-top:30px;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+footer{
+    background:#000;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+.gold{
+    color:#f4c430;
+    font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">DressKerala</div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#collection">Collection</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h1>DressKerala</h1>
+        <h2>Founder by THASHREEF</h2>
+        <p>
+            Premium fashion inspired by Kerala's culture and modern style.
+            Discover quality clothing crafted for comfort, elegance and confidence.
+        </p>
+
+        <a href="#collection" class="btn">Shop Now</a>
+    </div>
+</section>
+
+<section class="section" id="collection">
+    <h2 class="section-title">Featured Collection</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80">
+            <div class="card-content">
+                <h3>Premium T-Shirts</h3>
+                <p>Soft, stylish and comfortable everyday wear.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80">
+            <div class="card-content">
+                <h3>Fashion Collection</h3>
+                <p>Trendy outfits for every season and occasion.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=800&q=80">
+            <div class="card-content">
+                <h3>Kerala Style</h3>
+                <p>Traditional elegance blended with modern fashion.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="section" id="about">
+    <h2 class="section-title">About DressKerala</h2>
+
+    <div class="about">
+        <p>
+            DressKerala is a premium clothing brand dedicated to delivering
+            stylish, comfortable and high-quality fashion inspired by Kerala's
+            heritage and modern global trends.
+        </p>
+
+        <div class="founder-box">
+            <h3>Founder</h3>
+            <p class="gold">THASHREEF</p>
+            <p>
+                Founder and visionary behind DressKerala, committed to building
+                a trusted fashion brand that celebrates style, quality and innovation.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="contact">
+    <h2 class="section-title">Contact Us</h2>
+
+    <div class="about">
+        <p>Email: info@dresskerala.com</p>
+        <p>Instagram: @dresskerala</p>
+        <p>Phone: +91 XXXXX XXXXX</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 DressKerala. All Rights Reserved.</p>
+    <p class="gold">Founder by THASHREEF</p>
+</footer>
+
+</body>
+</html>
